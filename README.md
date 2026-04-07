@@ -3,9 +3,13 @@ board file to build a hat which fits on the LilyGo T-ETH Elite and utilizes the 
 Legally it is designed specifically for the E22P-915M30S since it is FCC compliant.
 
 C1 = 0.1 µF cap
+
 C2 = 22 µF cap
+
 C3 = 0.1 µF cap
+
 R1 = 100k ohm resistor
+
 R2 = 0 ohm resistor or fuse for whatever ebyte specifies on this pin
 
 holes are 2.5mm diameter, use 12.54mm standofs or 12mm and 0.5mm washers.
